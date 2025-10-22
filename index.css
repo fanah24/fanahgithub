@@ -1,0 +1,38 @@
+/* Réinitialisation de base */
+body, h1, p {
+    margin: 0;
+    padding: 0;
+}
+
+/* Style de l'arrière-plan du corps de la page */
+body {
+    font-family: Arial, sans-serif; /* Police de caractères */
+    background-color: #f4f4f9; /* Couleur de fond très claire */
+    color: #333; /* Couleur de texte principale */
+    display: flex; /* Active le mode flexbox pour le centrage */
+    justify-content: center; /* Centre horizontalement le contenu */
+    align-items: center; /* Centre verticalement le contenu */
+    height: 100vh; /* Prend toute la hauteur de la fenêtre (viewport height) */
+    text-align: center; /* Centre le texte à l'intérieur du container */
+}
+
+/* Style du conteneur principal */
+.container {
+    padding: 40px;
+    background-color: #ffffff; /* Fond blanc pour le conteneur */
+    border-radius: 10px; /* Coins arrondis */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Ombre légère */
+}
+
+/* Style du nom (titre principal) */
+h1 {
+    color: #007BFF; /* Couleur vive pour le nom */
+    font-size: 3em; /* Grande taille de police */
+    margin-bottom: 10px;
+}
+
+/* Style du paragraphe */
+p {
+    font-size: 1.2em;
+    color: #666;
+}
